@@ -1,0 +1,64 @@
+# ---------- Data (never commit datasets) ----------
+data/
+*.psv
+*.parquet
+*.csv
+*.feather
+*.h5
+*.zip
+*.tar.gz
+
+# ---------- Models and experiment outputs ----------
+models/
+*.pkl
+*.joblib
+*.pt
+*.pth
+*.onnx
+mlruns/
+mlartifacts/
+lightning_logs/
+wandb/
+optuna.db
+*.db
+*.sqlite3
+
+# ---------- Reports (keep final figures only if you want) ----------
+reports/tmp/
+
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ---------- Virtual environments ----------
+.venv/
+venv/
+env/
+
+# ---------- Jupyter ----------
+.ipynb_checkpoints/
+
+# ---------- Secrets and local config ----------
+.env
+.env.*
+*.key
+*.pem
+secrets/
+
+# ---------- IDE and OS ----------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ---------- Node (only if you build a React frontend later) ----------
+node_modules/
